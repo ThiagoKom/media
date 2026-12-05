@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-04T17:29:50.759Z",
- "followers": 5245,
+ "updated": "2026-12-05T17:33:33.095Z",
+ "followers": 5280,
  "reels": {
-  "best": 57983,
+  "best": 58832,
   "multiple": 11,
   "interaction": 19,
-  "saves": 7390,
-  "shares": 3304,
+  "saves": 7445,
+  "shares": 3348,
   "count": 40
  },
  "gender": {
-  "f": 2226,
-  "m": 2088
+  "f": 2239,
+  "m": 2093
  },
  "age": {
-  "13-17": 1.7,
+  "13-17": 1.8,
   "18-24": 15.2,
   "25-34": 46.5,
   "35-44": 18.9,
@@ -47,14 +47,14 @@
   {
    "name": "Porto Alegre",
    "uf": "RS",
-   "pct": 1.4,
+   "pct": 1.5,
    "lon": -51.23,
    "lat": -30.03
   },
   {
    "name": "Guarulhos",
    "uf": "SP",
-   "pct": 1.4,
+   "pct": 1.5,
    "lon": -46.53,
    "lat": -23.46
   },
@@ -96,7 +96,7 @@
   {
    "name": "São Bernardo do Campo",
    "uf": "SP",
-   "pct": 0.8,
+   "pct": 0.7,
    "lon": -46.56,
    "lat": -23.69
   },
@@ -129,13 +129,6 @@
    "lat": -8.05
   },
   {
-   "name": "Manaus",
-   "uf": "AM",
-   "pct": 0.6,
-   "lon": -60.02,
-   "lat": -3.12
-  },
-  {
    "name": "Belém",
    "uf": "PA",
    "pct": 0.6,
@@ -150,11 +143,25 @@
    "lat": -21.18
   },
   {
+   "name": "São José dos Campos",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": null,
+   "lat": null
+  },
+  {
    "name": "Niterói",
    "uf": "RJ",
    "pct": 0.5,
    "lon": -43.1,
    "lat": -22.88
+  },
+  {
+   "name": "Manaus",
+   "uf": "AM",
+   "pct": 0.5,
+   "lon": -60.02,
+   "lat": -3.12
   },
   {
    "name": "Diadema",
@@ -178,13 +185,6 @@
    "lat": -2.53
   },
   {
-   "name": "São José dos Campos",
-   "uf": "SP",
-   "pct": 0.4,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Jundiaí",
    "uf": "SP",
    "pct": 0.4,
@@ -197,6 +197,13 @@
    "pct": 0.4,
    "lon": -35.74,
    "lat": -9.67
+  },
+  {
+   "name": "Duque de Caxias",
+   "uf": "RJ",
+   "pct": 0.4,
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Sorocaba",
@@ -248,25 +255,11 @@
    "lat": null
   },
   {
-   "name": "Praia Grande",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Campo Grande",
    "uf": "MS",
    "pct": 0.3,
    "lon": -54.65,
    "lat": -20.46
-  },
-  {
-   "name": "Duque de Caxias",
-   "uf": "RJ",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
   },
   {
    "name": "Ceilândia",
@@ -316,6 +309,13 @@
    "pct": 0.3,
    "lon": -37.07,
    "lat": -10.91
+  },
+  {
+   "name": "Maringá",
+   "uf": "PR",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
   },
   {
    "name": "São José do Rio Prêto",
