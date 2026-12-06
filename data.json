@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-05T17:33:33.095Z",
- "followers": 5280,
+ "updated": "2026-12-06T17:30:49.302Z",
+ "followers": 5304,
  "reels": {
-  "best": 58832,
+  "best": 59719,
   "multiple": 11,
-  "interaction": 19,
-  "saves": 7445,
-  "shares": 3348,
+  "interaction": 18.1,
+  "saves": 7520,
+  "shares": 3381,
   "count": 40
  },
  "gender": {
-  "f": 2239,
-  "m": 2093
+  "f": 2255,
+  "m": 2109
  },
  "age": {
-  "13-17": 1.8,
+  "13-17": 1.7,
   "18-24": 15.2,
-  "25-34": 46.5,
-  "35-44": 18.9,
+  "25-34": 46.4,
+  "35-44": 19,
   "45-54": 11.6,
   "55-64": 4.6,
   "65+": 1.5
@@ -26,7 +26,7 @@
   {
    "name": "São Paulo",
    "uf": "SP",
-   "pct": 32.7,
+   "pct": 32.6,
    "lon": -46.63,
    "lat": -23.55
   },
@@ -73,6 +73,13 @@
    "lat": -25.43
   },
   {
+   "name": "Campinas",
+   "uf": "SP",
+   "pct": 1.1,
+   "lon": -47.06,
+   "lat": -22.91
+  },
+  {
    "name": "Osasco",
    "uf": "SP",
    "pct": 1,
@@ -87,11 +94,18 @@
    "lat": -23.66
   },
   {
-   "name": "Campinas",
-   "uf": "SP",
-   "pct": 1,
-   "lon": -47.06,
-   "lat": -22.91
+   "name": "Fortaleza",
+   "uf": "CE",
+   "pct": 0.8,
+   "lon": -38.52,
+   "lat": -3.73
+  },
+  {
+   "name": "Recife",
+   "uf": "PE",
+   "pct": 0.7,
+   "lon": -34.88,
+   "lat": -8.05
   },
   {
    "name": "São Bernardo do Campo",
@@ -108,13 +122,6 @@
    "lat": -16.68
   },
   {
-   "name": "Fortaleza",
-   "uf": "CE",
-   "pct": 0.7,
-   "lon": -38.52,
-   "lat": -3.73
-  },
-  {
    "name": "Florianópolis",
    "uf": "SC",
    "pct": 0.7,
@@ -122,18 +129,18 @@
    "lat": -27.6
   },
   {
-   "name": "Recife",
-   "uf": "PE",
-   "pct": 0.6,
-   "lon": -34.88,
-   "lat": -8.05
-  },
-  {
    "name": "Belém",
    "uf": "PA",
    "pct": 0.6,
    "lon": -48.5,
    "lat": -1.46
+  },
+  {
+   "name": "São Gonçalo",
+   "uf": "RJ",
+   "pct": 0.6,
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Ribeirão Prêto",
@@ -166,13 +173,6 @@
   {
    "name": "Diadema",
    "uf": "SP",
-   "pct": 0.5,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "São Gonçalo",
-   "uf": "RJ",
    "pct": 0.5,
    "lon": null,
    "lat": null
