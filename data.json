@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-06T17:30:49.302Z",
- "followers": 5304,
+ "updated": "2026-12-07T22:11:59.697Z",
+ "followers": 5330,
  "reels": {
-  "best": 59719,
+  "best": 60735,
   "multiple": 11,
   "interaction": 18.1,
-  "saves": 7520,
-  "shares": 3381,
+  "saves": 7592,
+  "shares": 3432,
   "count": 40
  },
  "gender": {
-  "f": 2255,
-  "m": 2109
+  "f": 2287,
+  "m": 2116
  },
  "age": {
   "13-17": 1.7,
   "18-24": 15.2,
-  "25-34": 46.4,
+  "25-34": 46.2,
   "35-44": 19,
-  "45-54": 11.6,
+  "45-54": 11.7,
   "55-64": 4.6,
   "65+": 1.5
  },
@@ -33,7 +33,7 @@
   {
    "name": "Rio de Janeiro",
    "uf": "RJ",
-   "pct": 4.8,
+   "pct": 4.9,
    "lon": -43.17,
    "lat": -22.91
   },
@@ -61,7 +61,7 @@
   {
    "name": "Salvador",
    "uf": "BA",
-   "pct": 1.3,
+   "pct": 1.4,
    "lon": -38.51,
    "lat": -12.97
   },
@@ -71,13 +71,6 @@
    "pct": 1.3,
    "lon": -49.27,
    "lat": -25.43
-  },
-  {
-   "name": "Campinas",
-   "uf": "SP",
-   "pct": 1.1,
-   "lon": -47.06,
-   "lat": -22.91
   },
   {
    "name": "Osasco",
@@ -94,6 +87,20 @@
    "lat": -23.66
   },
   {
+   "name": "Campinas",
+   "uf": "SP",
+   "pct": 1,
+   "lon": -47.06,
+   "lat": -22.91
+  },
+  {
+   "name": "São Bernardo do Campo",
+   "uf": "SP",
+   "pct": 0.8,
+   "lon": -46.56,
+   "lat": -23.69
+  },
+  {
    "name": "Fortaleza",
    "uf": "CE",
    "pct": 0.8,
@@ -108,13 +115,6 @@
    "lat": -8.05
   },
   {
-   "name": "São Bernardo do Campo",
-   "uf": "SP",
-   "pct": 0.7,
-   "lon": -46.56,
-   "lat": -23.69
-  },
-  {
    "name": "Goiânia",
    "uf": "GO",
    "pct": 0.7,
@@ -127,6 +127,13 @@
    "pct": 0.7,
    "lon": -48.55,
    "lat": -27.6
+  },
+  {
+   "name": "Manaus",
+   "uf": "AM",
+   "pct": 0.6,
+   "lon": -60.02,
+   "lat": -3.12
   },
   {
    "name": "Belém",
@@ -157,18 +164,25 @@
    "lat": null
   },
   {
+   "name": "Jundiaí",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Sorocaba",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": -47.45,
+   "lat": -23.5
+  },
+  {
    "name": "Niterói",
    "uf": "RJ",
    "pct": 0.5,
    "lon": -43.1,
    "lat": -22.88
-  },
-  {
-   "name": "Manaus",
-   "uf": "AM",
-   "pct": 0.5,
-   "lon": -60.02,
-   "lat": -3.12
   },
   {
    "name": "Diadema",
@@ -185,13 +199,6 @@
    "lat": -2.53
   },
   {
-   "name": "Jundiaí",
-   "uf": "SP",
-   "pct": 0.4,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Maceió",
    "uf": "AL",
    "pct": 0.4,
@@ -204,13 +211,6 @@
    "pct": 0.4,
    "lon": null,
    "lat": null
-  },
-  {
-   "name": "Sorocaba",
-   "uf": "SP",
-   "pct": 0.4,
-   "lon": -47.45,
-   "lat": -23.5
   },
   {
    "name": "Barueri",
@@ -318,18 +318,18 @@
    "lat": null
   },
   {
-   "name": "São José do Rio Prêto",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Vitória",
    "uf": "ES",
    "pct": 0.3,
    "lon": -40.34,
    "lat": -20.32
+  },
+  {
+   "name": "São José do Rio Prêto",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Taguatinga",
