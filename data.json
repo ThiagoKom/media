@@ -1,62 +1,62 @@
 {
- "updated": "2026-12-08T20:58:35.028Z",
- "followers": 5340,
+ "updated": "2026-12-09T23:44:35.076Z",
+ "followers": 5348,
  "reels": {
-  "best": 61404,
-  "multiple": 11,
+  "best": 61965,
+  "multiple": 12,
   "interaction": 18.2,
-  "saves": 7632,
-  "shares": 3448,
+  "saves": 7672,
+  "shares": 3457,
   "count": 40
  },
  "gender": {
-  "f": 2287,
-  "m": 2116
+  "f": 2304,
+  "m": 2126
  },
  "age": {
-  "13-17": 1.7,
-  "18-24": 15.2,
-  "25-34": 46.2,
-  "35-44": 19,
-  "45-54": 11.7,
-  "55-64": 4.6,
-  "65+": 1.5
+  "13-17": 1.8,
+  "18-24": 15.1,
+  "25-34": 45.9,
+  "35-44": 19.1,
+  "45-54": 11.8,
+  "55-64": 4.7,
+  "65+": 1.6
  },
  "cities": [
   {
    "name": "São Paulo",
    "uf": "SP",
-   "pct": 32.5,
+   "pct": 32.6,
    "lon": -46.63,
    "lat": -23.55
   },
   {
    "name": "Rio de Janeiro",
    "uf": "RJ",
-   "pct": 4.9,
+   "pct": 4.8,
    "lon": -43.17,
    "lat": -22.91
   },
   {
    "name": "Belo Horizonte",
    "uf": "MG",
-   "pct": 2.1,
+   "pct": 2.2,
    "lon": -43.94,
    "lat": -19.92
   },
   {
-   "name": "Porto Alegre",
-   "uf": "RS",
-   "pct": 1.5,
-   "lon": -51.23,
-   "lat": -30.03
-  },
-  {
    "name": "Guarulhos",
    "uf": "SP",
-   "pct": 1.5,
+   "pct": 1.6,
    "lon": -46.53,
    "lat": -23.46
+  },
+  {
+   "name": "Porto Alegre",
+   "uf": "RS",
+   "pct": 1.4,
+   "lon": -51.23,
+   "lat": -30.03
   },
   {
    "name": "Salvador",
@@ -94,18 +94,18 @@
    "lat": -22.91
   },
   {
+   "name": "São Bernardo do Campo",
+   "uf": "SP",
+   "pct": 0.8,
+   "lon": -46.56,
+   "lat": -23.69
+  },
+  {
    "name": "Recife",
    "uf": "PE",
    "pct": 0.7,
    "lon": -34.88,
    "lat": -8.05
-  },
-  {
-   "name": "São Bernardo do Campo",
-   "uf": "SP",
-   "pct": 0.7,
-   "lon": -46.56,
-   "lat": -23.69
   },
   {
    "name": "Goiânia",
@@ -241,6 +241,13 @@
    "lat": null
   },
   {
+   "name": "Taguatinga",
+   "uf": null,
+   "pct": 0.4,
+   "lon": null,
+   "lat": null
+  },
+  {
    "name": "Taboão da Serra",
    "uf": "SP",
    "pct": 0.4,
@@ -269,18 +276,18 @@
    "lat": null
   },
   {
-   "name": "Itaquaquecetuba",
-   "uf": "SP",
+   "name": "Luanda",
+   "uf": null,
    "pct": 0.3,
    "lon": null,
    "lat": null
   },
   {
-   "name": "Santos",
+   "name": "Itaquaquecetuba",
    "uf": "SP",
    "pct": 0.3,
-   "lon": -46.33,
-   "lat": -23.96
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Belford Roxo",
@@ -304,15 +311,22 @@
    "lat": null
   },
   {
-   "name": "Aracaju",
-   "uf": "SE",
-   "pct": 0.3,
-   "lon": -37.07,
-   "lat": -10.91
-  },
-  {
    "name": "Maringá",
    "uf": "PR",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Embu das Artes",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "São José do Rio Prêto",
+   "uf": "SP",
    "pct": 0.3,
    "lon": null,
    "lat": null
@@ -323,20 +337,6 @@
    "pct": 0.3,
    "lon": -40.34,
    "lat": -20.32
-  },
-  {
-   "name": "São José do Rio Prêto",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Taguatinga",
-   "uf": null,
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
   }
  ]
 }
