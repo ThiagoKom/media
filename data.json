@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-11T02:06:49.168Z",
- "followers": 5357,
+ "updated": "2026-12-12T01:58:03.422Z",
+ "followers": 5365,
  "reels": {
-  "best": 62344,
+  "best": 62639,
   "multiple": 12,
   "interaction": 18.2,
-  "saves": 7707,
-  "shares": 3470,
+  "saves": 7730,
+  "shares": 3479,
   "count": 40
  },
  "gender": {
-  "f": 2308,
-  "m": 2128
+  "f": 2310,
+  "m": 2127
  },
  "age": {
   "13-17": 1.8,
   "18-24": 15.1,
-  "25-34": 45.9,
+  "25-34": 45.8,
   "35-44": 19.1,
   "45-54": 11.9,
   "55-64": 4.7,
@@ -26,7 +26,7 @@
   {
    "name": "São Paulo",
    "uf": "SP",
-   "pct": 32.6,
+   "pct": 32.5,
    "lon": -46.63,
    "lat": -23.55
   },
@@ -262,6 +262,13 @@
    "lat": null
   },
   {
+   "name": "Taubaté",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
    "name": "Campo Grande",
    "uf": "MS",
    "pct": 0.3,
@@ -313,13 +320,6 @@
   {
    "name": "Maringá",
    "uf": "PR",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Embu das Artes",
-   "uf": "SP",
    "pct": 0.3,
    "lon": null,
    "lat": null
