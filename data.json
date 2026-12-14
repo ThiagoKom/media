@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-13T00:40:58.376Z",
- "followers": 5379,
+ "updated": "2026-12-14T00:14:26.868Z",
+ "followers": 5382,
  "reels": {
-  "best": 62967,
+  "best": 63333,
   "multiple": 12,
   "interaction": 18.2,
-  "saves": 7750,
-  "shares": 3506,
+  "saves": 7779,
+  "shares": 3516,
   "count": 40
  },
  "gender": {
@@ -33,7 +33,7 @@
   {
    "name": "Rio de Janeiro",
    "uf": "RJ",
-   "pct": 4.9,
+   "pct": 4.8,
    "lon": -43.17,
    "lat": -22.91
   },
