@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-14T00:14:26.868Z",
- "followers": 5382,
+ "updated": "2026-12-15T05:46:19.652Z",
+ "followers": 5394,
  "reels": {
-  "best": 63333,
+  "best": 63719,
   "multiple": 12,
   "interaction": 18.2,
-  "saves": 7779,
-  "shares": 3516,
+  "saves": 7811,
+  "shares": 3528,
   "count": 40
  },
  "gender": {
-  "f": 2310,
-  "m": 2127
+  "f": 2330,
+  "m": 2132
  },
  "age": {
-  "13-17": 1.8,
+  "13-17": 1.7,
   "18-24": 15.1,
-  "25-34": 45.8,
+  "25-34": 45.7,
   "35-44": 19.1,
-  "45-54": 11.9,
-  "55-64": 4.7,
-  "65+": 1.6
+  "45-54": 12.1,
+  "55-64": 4.8,
+  "65+": 1.5
  },
  "cities": [
   {
@@ -40,7 +40,7 @@
   {
    "name": "Belo Horizonte",
    "uf": "MG",
-   "pct": 2.1,
+   "pct": 2.2,
    "lon": -43.94,
    "lat": -19.92
   },
@@ -108,13 +108,6 @@
    "lat": -8.05
   },
   {
-   "name": "Goiânia",
-   "uf": "GO",
-   "pct": 0.7,
-   "lon": -49.25,
-   "lat": -16.68
-  },
-  {
    "name": "Fortaleza",
    "uf": "CE",
    "pct": 0.7,
@@ -127,6 +120,13 @@
    "pct": 0.7,
    "lon": -48.55,
    "lat": -27.6
+  },
+  {
+   "name": "Goiânia",
+   "uf": "GO",
+   "pct": 0.6,
+   "lon": -49.25,
+   "lat": -16.68
   },
   {
    "name": "Manaus",
@@ -176,6 +176,13 @@
    "pct": 0.5,
    "lon": -43.1,
    "lat": -22.88
+  },
+  {
+   "name": "Diadema",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": null,
+   "lat": null
   },
   {
    "name": "São Luís",
@@ -234,13 +241,6 @@
    "lat": null
   },
   {
-   "name": "Diadema",
-   "uf": "SP",
-   "pct": 0.4,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Taguatinga",
    "uf": null,
    "pct": 0.4,
@@ -283,18 +283,18 @@
    "lat": null
   },
   {
-   "name": "Luanda",
-   "uf": null,
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Itaquaquecetuba",
    "uf": "SP",
    "pct": 0.3,
    "lon": null,
    "lat": null
+  },
+  {
+   "name": "Santos",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": -46.33,
+   "lat": -23.96
   },
   {
    "name": "Belford Roxo",
@@ -325,18 +325,18 @@
    "lat": null
   },
   {
-   "name": "São José do Rio Prêto",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Vitória",
    "uf": "ES",
    "pct": 0.3,
    "lon": -40.34,
    "lat": -20.32
+  },
+  {
+   "name": "São José do Rio Prêto",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
   }
  ]
 }
