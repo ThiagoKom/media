@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-16T19:11:50.664Z",
- "followers": 5399,
+ "updated": "2026-12-17T15:27:40.865Z",
+ "followers": 5403,
  "reels": {
-  "best": 64087,
+  "best": 64325,
   "multiple": 12,
-  "interaction": 18.2,
-  "saves": 7829,
-  "shares": 3547,
+  "interaction": 18.1,
+  "saves": 7839,
+  "shares": 3557,
   "count": 40
  },
  "gender": {
-  "f": 2337,
-  "m": 2134
+  "f": 2340,
+  "m": 2136
  },
  "age": {
   "13-17": 1.7,
@@ -241,6 +241,13 @@
    "lat": null
   },
   {
+   "name": "Nova Iguaçu",
+   "uf": "RJ",
+   "pct": 0.4,
+   "lon": null,
+   "lat": null
+  },
+  {
    "name": "Juiz de Fora",
    "uf": "MG",
    "pct": 0.4,
@@ -306,13 +313,6 @@
   {
    "name": "Bauru",
    "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Nova Iguaçu",
-   "uf": "RJ",
    "pct": 0.3,
    "lon": null,
    "lat": null
