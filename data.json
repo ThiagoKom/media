@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-18T15:27:45.602Z",
- "followers": 5431,
+ "updated": "2026-12-19T14:46:37.533Z",
+ "followers": 5433,
  "reels": {
-  "best": 64490,
+  "best": 64619,
   "multiple": 12,
   "interaction": 18.1,
-  "saves": 7865,
-  "shares": 3575,
+  "saves": 7871,
+  "shares": 3576,
   "count": 40
  },
  "gender": {
-  "f": 2342,
-  "m": 2136
+  "f": 2356,
+  "m": 2146
  },
  "age": {
-  "13-17": 1.7,
+  "13-17": 1.8,
   "18-24": 15,
-  "25-34": 45.5,
-  "35-44": 19.3,
+  "25-34": 45.6,
+  "35-44": 19.2,
   "45-54": 12.1,
-  "55-64": 4.8,
+  "55-64": 4.9,
   "65+": 1.6
  },
  "cities": [
@@ -33,7 +33,7 @@
   {
    "name": "Rio de Janeiro",
    "uf": "RJ",
-   "pct": 4.8,
+   "pct": 4.9,
    "lon": -43.17,
    "lat": -22.91
   },
@@ -75,7 +75,7 @@
   {
    "name": "Osasco",
    "uf": "SP",
-   "pct": 1.1,
+   "pct": 1,
    "lon": -46.79,
    "lat": -23.53
   },
@@ -122,13 +122,6 @@
    "lat": -27.6
   },
   {
-   "name": "Niterói",
-   "uf": "RJ",
-   "pct": 0.6,
-   "lon": -43.1,
-   "lat": -22.88
-  },
-  {
    "name": "Goiânia",
    "uf": "GO",
    "pct": 0.6,
@@ -171,11 +164,11 @@
    "lat": null
   },
   {
-   "name": "Sorocaba",
-   "uf": "SP",
+   "name": "Niterói",
+   "uf": "RJ",
    "pct": 0.5,
-   "lon": -47.45,
-   "lat": -23.5
+   "lon": -43.1,
+   "lat": -22.88
   },
   {
    "name": "Diadema",
@@ -213,11 +206,11 @@
    "lat": null
   },
   {
-   "name": "Belford Roxo",
-   "uf": "RJ",
+   "name": "Sorocaba",
+   "uf": "SP",
    "pct": 0.4,
-   "lon": null,
-   "lat": null
+   "lon": -47.45,
+   "lat": -23.5
   },
   {
    "name": "Barueri",
@@ -229,6 +222,13 @@
   {
    "name": "Carapicuíba",
    "uf": "SP",
+   "pct": 0.4,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Juiz de Fora",
+   "uf": "MG",
    "pct": 0.4,
    "lon": null,
    "lat": null
@@ -283,11 +283,11 @@
    "lat": null
   },
   {
-   "name": "Santos",
-   "uf": "SP",
+   "name": "Belford Roxo",
+   "uf": "RJ",
    "pct": 0.3,
-   "lon": -46.33,
-   "lat": -23.96
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Bauru",
@@ -311,8 +311,8 @@
    "lat": null
   },
   {
-   "name": "Juiz de Fora",
-   "uf": "MG",
+   "name": "Maringá",
+   "uf": "PR",
    "pct": 0.3,
    "lon": null,
    "lat": null
