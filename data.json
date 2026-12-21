@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T14:56:04.452Z",
- "followers": 5443,
+ "updated": "2026-12-21T18:18:26.607Z",
+ "followers": 5462,
  "reels": {
-  "best": 64825,
+  "best": 65166,
   "multiple": 12,
   "interaction": 18.1,
-  "saves": 7891,
-  "shares": 3586,
+  "saves": 7919,
+  "shares": 3598,
   "count": 40
  },
  "gender": {
-  "f": 2360,
-  "m": 2147
+  "f": 2366,
+  "m": 2151
  },
  "age": {
-  "13-17": 1.8,
+  "13-17": 1.7,
   "18-24": 15,
   "25-34": 45.5,
   "35-44": 19.3,
   "45-54": 12.1,
-  "55-64": 4.8,
+  "55-64": 4.9,
   "65+": 1.6
  },
  "cities": [
@@ -33,7 +33,7 @@
   {
    "name": "Rio de Janeiro",
    "uf": "RJ",
-   "pct": 4.9,
+   "pct": 4.8,
    "lon": -43.17,
    "lat": -22.91
   },
@@ -108,6 +108,13 @@
    "lat": -8.05
   },
   {
+   "name": "Goiânia",
+   "uf": "GO",
+   "pct": 0.7,
+   "lon": -49.25,
+   "lat": -16.68
+  },
+  {
    "name": "Fortaleza",
    "uf": "CE",
    "pct": 0.7,
@@ -122,13 +129,6 @@
    "lat": -27.6
   },
   {
-   "name": "Goiânia",
-   "uf": "GO",
-   "pct": 0.6,
-   "lon": -49.25,
-   "lat": -16.68
-  },
-  {
    "name": "Manaus",
    "uf": "AM",
    "pct": 0.6,
@@ -141,13 +141,6 @@
    "pct": 0.6,
    "lon": -48.5,
    "lat": -1.46
-  },
-  {
-   "name": "São Gonçalo",
-   "uf": "RJ",
-   "pct": 0.6,
-   "lon": null,
-   "lat": null
   },
   {
    "name": "Ribeirão Prêto",
@@ -178,6 +171,13 @@
    "lat": null
   },
   {
+   "name": "São Gonçalo",
+   "uf": "RJ",
+   "pct": 0.5,
+   "lon": null,
+   "lat": null
+  },
+  {
    "name": "São Luís",
    "uf": "MA",
    "pct": 0.4,
@@ -199,8 +199,8 @@
    "lat": -9.67
   },
   {
-   "name": "Duque de Caxias",
-   "uf": "RJ",
+   "name": "Itaquaquecetuba",
+   "uf": "SP",
    "pct": 0.4,
    "lon": null,
    "lat": null
@@ -248,13 +248,6 @@
    "lat": null
   },
   {
-   "name": "Taubaté",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Uberlândia",
    "uf": "MG",
    "pct": 0.3,
@@ -269,18 +262,18 @@
    "lat": -20.46
   },
   {
-   "name": "Ceilândia",
-   "uf": null,
+   "name": "Duque de Caxias",
+   "uf": "RJ",
    "pct": 0.3,
    "lon": null,
    "lat": null
   },
   {
-   "name": "Itaquaquecetuba",
+   "name": "Santos",
    "uf": "SP",
    "pct": 0.3,
-   "lon": null,
-   "lat": null
+   "lon": -46.33,
+   "lat": -23.96
   },
   {
    "name": "Belford Roxo",
@@ -318,7 +311,7 @@
    "lat": null
   },
   {
-   "name": "São José do Rio Prêto",
+   "name": "Embu das Artes",
    "uf": "SP",
    "pct": 0.3,
    "lon": null,
@@ -330,6 +323,13 @@
    "pct": 0.3,
    "lon": -40.34,
    "lat": -20.32
+  },
+  {
+   "name": "São José do Rio Prêto",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Taguatinga",
