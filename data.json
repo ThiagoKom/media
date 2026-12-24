@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-23T16:04:06.990Z",
- "followers": 5479,
+ "updated": "2026-12-24T15:58:59.486Z",
+ "followers": 5488,
  "reels": {
-  "best": 65530,
+  "best": 65689,
   "multiple": 12,
   "interaction": 19,
-  "saves": 7940,
-  "shares": 3629,
+  "saves": 7948,
+  "shares": 3632,
   "count": 40
  },
  "gender": {
-  "f": 2379,
-  "m": 2152
+  "f": 2383,
+  "m": 2168
  },
  "age": {
   "13-17": 1.7,
-  "18-24": 15,
+  "18-24": 14.9,
   "25-34": 45.3,
   "35-44": 19.4,
   "45-54": 12.2,
@@ -40,7 +40,7 @@
   {
    "name": "Belo Horizonte",
    "uf": "MG",
-   "pct": 2.1,
+   "pct": 2.2,
    "lon": -43.94,
    "lat": -19.92
   },
@@ -66,18 +66,18 @@
    "lat": -25.43
   },
   {
-   "name": "Salvador",
-   "uf": "BA",
-   "pct": 1.2,
-   "lon": -38.51,
-   "lat": -12.97
-  },
-  {
    "name": "Osasco",
    "uf": "SP",
    "pct": 1.1,
    "lon": -46.79,
    "lat": -23.53
+  },
+  {
+   "name": "Salvador",
+   "uf": "BA",
+   "pct": 1.1,
+   "lon": -38.51,
+   "lat": -12.97
   },
   {
    "name": "Santo André",
@@ -143,11 +143,25 @@
    "lat": -1.46
   },
   {
+   "name": "Ribeirão Prêto",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": -47.81,
+   "lat": -21.18
+  },
+  {
    "name": "São José dos Campos",
    "uf": "SP",
    "pct": 0.5,
    "lon": null,
    "lat": null
+  },
+  {
+   "name": "Sorocaba",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": -47.45,
+   "lat": -23.5
   },
   {
    "name": "Niterói",
@@ -171,13 +185,6 @@
    "lat": null
   },
   {
-   "name": "Ribeirão Prêto",
-   "uf": "SP",
-   "pct": 0.4,
-   "lon": -47.81,
-   "lat": -21.18
-  },
-  {
    "name": "São Luís",
    "uf": "MA",
    "pct": 0.4,
@@ -199,18 +206,18 @@
    "lat": -9.67
   },
   {
-   "name": "Itaquaquecetuba",
-   "uf": "SP",
+   "name": "Duque de Caxias",
+   "uf": "RJ",
    "pct": 0.4,
    "lon": null,
    "lat": null
   },
   {
-   "name": "Sorocaba",
+   "name": "Itaquaquecetuba",
    "uf": "SP",
    "pct": 0.4,
-   "lon": -47.45,
-   "lat": -23.5
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Barueri",
@@ -262,18 +269,18 @@
    "lat": -20.46
   },
   {
-   "name": "Duque de Caxias",
-   "uf": "RJ",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Ceilândia",
    "uf": null,
    "pct": 0.3,
    "lon": null,
    "lat": null
+  },
+  {
+   "name": "Santos",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": -46.33,
+   "lat": -23.96
   },
   {
    "name": "Belford Roxo",
@@ -299,13 +306,6 @@
   {
    "name": "Nova Iguaçu",
    "uf": "RJ",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Cotia",
-   "uf": "SP",
    "pct": 0.3,
    "lon": null,
    "lat": null
