@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-25T16:02:59.245Z",
- "followers": 5495,
+ "updated": "2026-12-26T15:23:31.413Z",
+ "followers": 5494,
  "reels": {
-  "best": 65812,
+  "best": 65988,
   "multiple": 12,
   "interaction": 19,
-  "saves": 7953,
-  "shares": 3638,
+  "saves": 7964,
+  "shares": 3643,
   "count": 40
  },
  "gender": {
   "f": 2391,
-  "m": 2172
+  "m": 2176
  },
  "age": {
   "13-17": 1.7,
   "18-24": 14.9,
   "25-34": 45.3,
-  "35-44": 19.3,
+  "35-44": 19.4,
   "45-54": 12.3,
   "55-64": 4.9,
   "65+": 1.6
@@ -26,23 +26,30 @@
   {
    "name": "São Paulo",
    "uf": "SP",
-   "pct": 32.2,
+   "pct": 32.1,
    "lon": -46.63,
    "lat": -23.55
   },
   {
    "name": "Rio de Janeiro",
    "uf": "RJ",
-   "pct": 4.8,
+   "pct": 4.9,
    "lon": -43.17,
    "lat": -22.91
   },
   {
    "name": "Belo Horizonte",
    "uf": "MG",
-   "pct": 2.1,
+   "pct": 2.2,
    "lon": -43.94,
    "lat": -19.92
+  },
+  {
+   "name": "Porto Alegre",
+   "uf": "RS",
+   "pct": 1.5,
+   "lon": -51.23,
+   "lat": -30.03
   },
   {
    "name": "Guarulhos",
@@ -50,13 +57,6 @@
    "pct": 1.5,
    "lon": -46.53,
    "lat": -23.46
-  },
-  {
-   "name": "Porto Alegre",
-   "uf": "RS",
-   "pct": 1.4,
-   "lon": -51.23,
-   "lat": -30.03
   },
   {
    "name": "Curitiba",
@@ -80,18 +80,18 @@
    "lat": -23.53
   },
   {
+   "name": "Campinas",
+   "uf": "SP",
+   "pct": 1.1,
+   "lon": -47.06,
+   "lat": -22.91
+  },
+  {
    "name": "Santo André",
    "uf": "SP",
    "pct": 1,
    "lon": -46.54,
    "lat": -23.66
-  },
-  {
-   "name": "Campinas",
-   "uf": "SP",
-   "pct": 1,
-   "lon": -47.06,
-   "lat": -22.91
   },
   {
    "name": "São Bernardo do Campo",
@@ -136,13 +136,6 @@
    "lat": -3.12
   },
   {
-   "name": "Belém",
-   "uf": "PA",
-   "pct": 0.6,
-   "lon": -48.5,
-   "lat": -1.46
-  },
-  {
    "name": "Ribeirão Prêto",
    "uf": "SP",
    "pct": 0.5,
@@ -178,6 +171,13 @@
    "lat": null
   },
   {
+   "name": "Belém",
+   "uf": "PA",
+   "pct": 0.5,
+   "lon": -48.5,
+   "lat": -1.46
+  },
+  {
    "name": "São Gonçalo",
    "uf": "RJ",
    "pct": 0.5,
@@ -208,13 +208,6 @@
   {
    "name": "Duque de Caxias",
    "uf": "RJ",
-   "pct": 0.4,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Itaquaquecetuba",
-   "uf": "SP",
    "pct": 0.4,
    "lon": null,
    "lat": null
@@ -271,6 +264,13 @@
   {
    "name": "Ceilândia",
    "uf": null,
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Itaquaquecetuba",
+   "uf": "SP",
    "pct": 0.3,
    "lon": null,
    "lat": null
