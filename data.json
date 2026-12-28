@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-27T15:46:12.019Z",
- "followers": 5498,
+ "updated": "2026-12-28T19:30:53.323Z",
+ "followers": 5494,
  "reels": {
-  "best": 66154,
+  "best": 66340,
   "multiple": 12,
   "interaction": 19,
-  "saves": 7975,
-  "shares": 3650,
+  "saves": 7987,
+  "shares": 3657,
   "count": 40
  },
  "gender": {
-  "f": 2393,
-  "m": 2176
+  "f": 2397,
+  "m": 2177
  },
  "age": {
   "13-17": 1.7,
   "18-24": 14.9,
-  "25-34": 45.3,
+  "25-34": 45.2,
   "35-44": 19.4,
-  "45-54": 12.3,
-  "55-64": 4.9,
+  "45-54": 12.4,
+  "55-64": 5,
   "65+": 1.6
  },
  "cities": [
@@ -54,7 +54,7 @@
   {
    "name": "Guarulhos",
    "uf": "SP",
-   "pct": 1.4,
+   "pct": 1.5,
    "lon": -46.53,
    "lat": -23.46
   },
@@ -136,6 +136,13 @@
    "lat": -3.12
   },
   {
+   "name": "Ribeirão Prêto",
+   "uf": "SP",
+   "pct": 0.5,
+   "lon": -47.81,
+   "lat": -21.18
+  },
+  {
    "name": "São José dos Campos",
    "uf": "SP",
    "pct": 0.5,
@@ -176,20 +183,6 @@
    "pct": 0.5,
    "lon": null,
    "lat": null
-  },
-  {
-   "name": "Ribeirão Prêto",
-   "uf": "SP",
-   "pct": 0.4,
-   "lon": -47.81,
-   "lat": -21.18
-  },
-  {
-   "name": "São Luís",
-   "uf": "MA",
-   "pct": 0.4,
-   "lon": -44.3,
-   "lat": -2.53
   },
   {
    "name": "Jundiaí",
@@ -241,6 +234,13 @@
    "lat": null
   },
   {
+   "name": "São Luís",
+   "uf": "MA",
+   "pct": 0.3,
+   "lon": -44.3,
+   "lat": -2.53
+  },
+  {
    "name": "Mogi das Cruzes",
    "uf": "SP",
    "pct": 0.3,
@@ -263,13 +263,6 @@
   },
   {
    "name": "Ceilândia",
-   "uf": null,
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Luanda",
    "uf": null,
    "pct": 0.3,
    "lon": null,
@@ -313,6 +306,13 @@
   {
    "name": "Nova Iguaçu",
    "uf": "RJ",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Maringá",
+   "uf": "PR",
    "pct": 0.3,
    "lon": null,
    "lat": null
