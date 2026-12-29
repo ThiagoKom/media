@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-28T19:30:53.323Z",
- "followers": 5494,
+ "updated": "2026-12-29T16:50:44.106Z",
+ "followers": 5496,
  "reels": {
-  "best": 66340,
+  "best": 66481,
   "multiple": 12,
   "interaction": 19,
-  "saves": 7987,
-  "shares": 3657,
+  "saves": 7994,
+  "shares": 3665,
   "count": 40
  },
  "gender": {
-  "f": 2397,
+  "f": 2395,
   "m": 2177
  },
  "age": {
   "13-17": 1.7,
-  "18-24": 14.9,
-  "25-34": 45.2,
+  "18-24": 14.8,
+  "25-34": 45.1,
   "35-44": 19.4,
   "45-54": 12.4,
   "55-64": 5,
@@ -129,13 +129,6 @@
    "lat": -27.6
   },
   {
-   "name": "Manaus",
-   "uf": "AM",
-   "pct": 0.6,
-   "lon": -60.02,
-   "lat": -3.12
-  },
-  {
    "name": "Ribeirão Prêto",
    "uf": "SP",
    "pct": 0.5,
@@ -164,6 +157,13 @@
    "lat": -22.88
   },
   {
+   "name": "Manaus",
+   "uf": "AM",
+   "pct": 0.5,
+   "lon": -60.02,
+   "lat": -3.12
+  },
+  {
    "name": "Diadema",
    "uf": "SP",
    "pct": 0.5,
@@ -183,6 +183,13 @@
    "pct": 0.5,
    "lon": null,
    "lat": null
+  },
+  {
+   "name": "São Luís",
+   "uf": "MA",
+   "pct": 0.4,
+   "lon": -44.3,
+   "lat": -2.53
   },
   {
    "name": "Jundiaí",
@@ -234,13 +241,6 @@
    "lat": null
   },
   {
-   "name": "São Luís",
-   "uf": "MA",
-   "pct": 0.3,
-   "lon": -44.3,
-   "lat": -2.53
-  },
-  {
    "name": "Mogi das Cruzes",
    "uf": "SP",
    "pct": 0.3,
@@ -248,11 +248,11 @@
    "lat": null
   },
   {
-   "name": "Uberlândia",
-   "uf": "MG",
+   "name": "Itapecerica de Serra",
+   "uf": "SP",
    "pct": 0.3,
-   "lon": -48.28,
-   "lat": -18.92
+   "lon": null,
+   "lat": null
   },
   {
    "name": "Campo Grande",
