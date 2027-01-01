@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T16:50:23.527Z",
- "followers": 5500,
+ "updated": "2027-01-01T16:58:22.860Z",
+ "followers": 5499,
  "reels": {
-  "best": 66709,
+  "best": 66794,
   "multiple": 12,
   "interaction": 19,
-  "saves": 8006,
-  "shares": 3679,
+  "saves": 8015,
+  "shares": 3681,
   "count": 40
  },
  "gender": {
-  "f": 2398,
+  "f": 2400,
   "m": 2179
  },
  "age": {
@@ -45,18 +45,18 @@
    "lat": -19.92
   },
   {
-   "name": "Guarulhos",
-   "uf": "SP",
-   "pct": 1.5,
-   "lon": -46.53,
-   "lat": -23.46
-  },
-  {
    "name": "Porto Alegre",
    "uf": "RS",
    "pct": 1.4,
    "lon": -51.23,
    "lat": -30.03
+  },
+  {
+   "name": "Guarulhos",
+   "uf": "SP",
+   "pct": 1.4,
+   "lon": -46.53,
+   "lat": -23.46
   },
   {
    "name": "Salvador",
@@ -73,18 +73,18 @@
    "lat": -25.43
   },
   {
+   "name": "Osasco",
+   "uf": "SP",
+   "pct": 1.1,
+   "lon": -46.79,
+   "lat": -23.53
+  },
+  {
    "name": "Campinas",
    "uf": "SP",
    "pct": 1.1,
    "lon": -47.06,
    "lat": -22.91
-  },
-  {
-   "name": "Osasco",
-   "uf": "SP",
-   "pct": 1,
-   "lon": -46.79,
-   "lat": -23.53
   },
   {
    "name": "Santo André",
@@ -101,16 +101,9 @@
    "lat": -23.69
   },
   {
-   "name": "Recife",
-   "uf": "PE",
-   "pct": 0.7,
-   "lon": -34.88,
-   "lat": -8.05
-  },
-  {
    "name": "Fortaleza",
    "uf": "CE",
-   "pct": 0.7,
+   "pct": 0.8,
    "lon": -38.52,
    "lat": -3.73
   },
@@ -120,6 +113,13 @@
    "pct": 0.7,
    "lon": -48.55,
    "lat": -27.6
+  },
+  {
+   "name": "Recife",
+   "uf": "PE",
+   "pct": 0.6,
+   "lon": -34.88,
+   "lat": -8.05
   },
   {
    "name": "Goiânia",
@@ -206,7 +206,21 @@
    "lat": null
   },
   {
+   "name": "Itaquaquecetuba",
+   "uf": "SP",
+   "pct": 0.4,
+   "lon": null,
+   "lat": null
+  },
+  {
    "name": "Barueri",
+   "uf": "SP",
+   "pct": 0.4,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Mauá",
    "uf": "SP",
    "pct": 0.4,
    "lon": null,
@@ -229,13 +243,6 @@
   {
    "name": "Diadema",
    "uf": "SP",
-   "pct": 0.4,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Taguatinga",
-   "uf": null,
    "pct": 0.4,
    "lon": null,
    "lat": null
@@ -276,13 +283,6 @@
    "lat": null
   },
   {
-   "name": "Itaquaquecetuba",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
    "name": "Santos",
    "uf": "SP",
    "pct": 0.3,
@@ -298,13 +298,6 @@
   },
   {
    "name": "Bauru",
-   "uf": "SP",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Mauá",
    "uf": "SP",
    "pct": 0.3,
    "lon": null,
@@ -334,6 +327,13 @@
   {
    "name": "São José do Rio Prêto",
    "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Taguatinga",
+   "uf": null,
    "pct": 0.3,
    "lon": null,
    "lat": null
