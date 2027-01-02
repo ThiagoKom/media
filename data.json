@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-01T16:58:22.860Z",
- "followers": 5499,
+ "updated": "2027-01-02T15:54:33.655Z",
+ "followers": 5496,
  "reels": {
-  "best": 66794,
+  "best": 66923,
   "multiple": 12,
   "interaction": 19,
-  "saves": 8015,
-  "shares": 3681,
+  "saves": 8021,
+  "shares": 3684,
   "count": 40
  },
  "gender": {
@@ -18,7 +18,7 @@
   "18-24": 14.8,
   "25-34": 45.1,
   "35-44": 19.4,
-  "45-54": 12.4,
+  "45-54": 12.5,
   "55-64": 5,
   "65+": 1.6
  },
@@ -26,7 +26,7 @@
   {
    "name": "São Paulo",
    "uf": "SP",
-   "pct": 31.8,
+   "pct": 31.6,
    "lon": -46.63,
    "lat": -23.55
   },
@@ -45,18 +45,18 @@
    "lat": -19.92
   },
   {
+   "name": "Guarulhos",
+   "uf": "SP",
+   "pct": 1.5,
+   "lon": -46.53,
+   "lat": -23.46
+  },
+  {
    "name": "Porto Alegre",
    "uf": "RS",
    "pct": 1.4,
    "lon": -51.23,
    "lat": -30.03
-  },
-  {
-   "name": "Guarulhos",
-   "uf": "SP",
-   "pct": 1.4,
-   "lon": -46.53,
-   "lat": -23.46
   },
   {
    "name": "Salvador",
@@ -108,6 +108,13 @@
    "lat": -3.73
   },
   {
+   "name": "Goiânia",
+   "uf": "GO",
+   "pct": 0.7,
+   "lon": -49.25,
+   "lat": -16.68
+  },
+  {
    "name": "Florianópolis",
    "uf": "SC",
    "pct": 0.7,
@@ -120,13 +127,6 @@
    "pct": 0.6,
    "lon": -34.88,
    "lat": -8.05
-  },
-  {
-   "name": "Goiânia",
-   "uf": "GO",
-   "pct": 0.6,
-   "lon": -49.25,
-   "lat": -16.68
   },
   {
    "name": "Belém",
@@ -148,13 +148,6 @@
    "pct": 0.5,
    "lon": null,
    "lat": null
-  },
-  {
-   "name": "Sorocaba",
-   "uf": "SP",
-   "pct": 0.5,
-   "lon": -47.45,
-   "lat": -23.5
   },
   {
    "name": "Niterói",
@@ -213,6 +206,13 @@
    "lat": null
   },
   {
+   "name": "Sorocaba",
+   "uf": "SP",
+   "pct": 0.4,
+   "lon": -47.45,
+   "lat": -23.5
+  },
+  {
    "name": "Barueri",
    "uf": "SP",
    "pct": 0.4,
@@ -256,6 +256,13 @@
   },
   {
    "name": "Mogi das Cruzes",
+   "uf": "SP",
+   "pct": 0.3,
+   "lon": null,
+   "lat": null
+  },
+  {
+   "name": "Itapecerica de Serra",
    "uf": "SP",
    "pct": 0.3,
    "lon": null,
@@ -306,13 +313,6 @@
   {
    "name": "Nova Iguaçu",
    "uf": "RJ",
-   "pct": 0.3,
-   "lon": null,
-   "lat": null
-  },
-  {
-   "name": "Maringá",
-   "uf": "PR",
    "pct": 0.3,
    "lon": null,
    "lat": null
